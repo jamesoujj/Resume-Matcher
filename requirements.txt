@@ -51,7 +51,7 @@ pathy==0.10.2
 Pillow==10.3.0
 plotly==5.15.0
 preshed==3.0.8
-protobuf==4.23.4
+protobuf==4.25.8
 pyarrow==14.0.1
 pydeck==0.8.1b0
 Pygments==2.15.1
